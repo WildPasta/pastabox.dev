@@ -1,5 +1,5 @@
 ---
-title: "HTB DFIR Sherlock: CAMouflage"
+title: "[EN] HTB DFIR Sherlock: CAMouflage"
 type: "posts"
 author: WildPasta
 author_url: "https://medium.com/@wildpasta"
